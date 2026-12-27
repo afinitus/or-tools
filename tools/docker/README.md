@@ -31,7 +31,7 @@ make --directory=tools/docker
 
 For example to test inside an `Alpine` container:
 ```sh
-make alpine-edge_test
+make amd64_alpine-edge_test
 ```
 
 ## Docker layers
