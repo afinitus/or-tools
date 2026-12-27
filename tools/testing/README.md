@@ -226,5 +226,5 @@ class BinaryTestingPyTest(binary_test.BinaryTestCase):
 ```
 
 NOTE: Python already has all the infrastructure to test values and so the
-`extract` command only accepts `num@()` as a placeholder. Contrary to `bintest`
+`extract` command only accepts `@num()` as a placeholder. Contrary to `bintest`
 above it will not accept numerical constraints.
