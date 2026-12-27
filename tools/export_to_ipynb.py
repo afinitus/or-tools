@@ -153,7 +153,10 @@ for idx, (c_block, s, e) in enumerate(
         print(f"Rewrite import {c_block.module}.{c_block.names[0].name}...")
         FULL_TEXT += "from ortools.sat.colab import flags\n"
     # Unwrap __main__ function
-    elif isinstance(c_block, ast.If) and c_block.test.comparators[0].s == "__main__":
+    elif (
+        isinstance(c_block, ast.If)
+        and c_block.test.comparators[0].value == "__main__"
+    ):
         print("Unwrapping main function...")
         c_lines = lines[s + 1 : e]
         # remove start and de-indent lines
