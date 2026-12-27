@@ -34,9 +34,9 @@ Dockers [Alpine, Archlinux, Centos, Debian, Fedora, OpenSuse, Ubuntu]: [![Status
 <a href="docs/ci.md">CI</a> |
 </nav>
 
-OR-Tools comes with a Bazel based build ([WORKSPACE](../WORKSPACE)) that can be
-used on a wide range of platforms. If you don't have Bazel installed already,
-you can download it for free from <https://bazel.build/>.
+OR-Tools comes with a Bazel based build ([MODULE.bazel](../MODULE.bazel)) that
+can be used on a wide range of platforms. If you don't have Bazel installed
+already, you can download it for free from <https://bazel.build/>.
 
 **warning: Currently OR-Tools Bazel doesn't support Python, Java nor .Net,
 please use the Makefile or CMake based build instead.**
